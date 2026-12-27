@@ -10,11 +10,13 @@
 
 ## طريقة التحميل
 
-1. من متجر Google Play في الشاشة، نزّل تطبيق **Downloader by AFTVnews**.
+1. من متجر Google Play في الشاشة، نزّل تطبيق **[Downloader by AFTVnews](https://play.google.com/store/apps/details?id=com.esaba.downloader)**.
 2. افتحه، واكتب الرقم `8373335` في خانة الرابط، واضغط Go.
 3. لما يخلص التحميل، اضغط Install.
 4. إذا طلبت الشاشة إذن التثبيت، افتح الإعدادات اللي تظهر لك، واسمح لـ Downloader، وارجع واضغط Install.
 5. تلقى «تلقراميات» مع تطبيقات الشاشة.
+
+عندك التطبيق وتبغى توريه لغيرك؟ من شاشة الحسابات اضغط «نزّله على شاشة ثانية»، وتطلع الخطوات والرقم على شاشتك.
 
 أو حمّل [ملف التطبيق](https://github.com/jabaliov/talqramiyat/releases/latest/download/talqramiyat.apk) مباشرة. يحتاج Android 7 أو أحدث.
 
