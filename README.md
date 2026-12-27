@@ -1,64 +1,101 @@
+<a href="#install"><img src="images/hero.jpg" width="100%" alt="تلقراميات: قنواتك في تليقرام، على شاشة بيتك"></a>
+
+<p align="center" dir="rtl"><br><a href="#install"><img src="images/get.svg" height="58" alt="حمّل التطبيق"></a> &nbsp; <a href="https://wa.me/?text=%D9%84%D9%82%D9%8A%D8%AA%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D9%8A%D8%B7%D9%84%D9%91%D8%B9%20%D9%82%D9%86%D9%88%D8%A7%D8%AA%20%D8%AA%D9%84%D9%8A%D9%82%D8%B1%D8%A7%D9%85%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86%D8%8C%20%D9%85%D8%B1%D8%AA%D8%A8%D8%A9%20%D9%85%D8%B3%D9%84%D8%B3%D9%84%D8%A7%D8%AA%20%D9%88%D8%A3%D9%81%D9%84%D8%A7%D9%85%20%D9%88%D8%B5%D9%88%D8%AA%D9%8A%D8%A7%D8%AA.%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%20%D9%84%D8%B4%D8%A7%D8%B4%D8%A7%D8%AA%20Android%20TV.%0A%D8%B1%D9%82%D9%85%D9%87%20%D9%81%D9%8A%20Downloader%3A%208373335%0Ahttps%3A//github.com/jabaliov/talqramiyat"><img src="images/send.svg" height="58" alt="أرسله في واتساب"></a><br><br></p>
+
+<h3 align="center" dir="rtl">المسلسل اللي تتابعه في تليقرام ما مكانه الجوال.<br>افتحه على التلفزيون، مرتب، ويكمّل معك من نفس الدقيقة.</h3>
+
+<p align="center" dir="rtl">مجاني، وبدون إعلانات منا، وبدون خادم يستقبل بياناتك.<br>اكتب <b>8373335</b> في Downloader، وينزل على شاشتك.<br><br></p>
+
+<img src="images/order.jpg" width="100%" alt="من محادثة طويلة إلى مكتبة مرتبة. يقرأ أسماء الحلقات في قناتك، ويجمع كل مسلسل في صفحة وحدة">
+
+<img src="images/new.jpg" width="100%" alt="نزلت حلقة جديدة؟ يقول لك. فيديو أو صوت أو بث، ينبهك وهو مفتوح">
+
+<img src="images/family.jpg" width="100%" alt="شاشة وحدة، ولكل واحد حسابه برقمه السري. والعام لضيوفك، يشوفون فيه اللي شاركته بس">
+
+<img src="images/audio.jpg" width="100%" alt="والصوتيات لها مكانها: ألبومات وفنانون وبودكاست، وتكمّل لو سوّدت الشاشة">
+
+<h2 align="center" dir="rtl">وش تحصل بعد؟</h2>
+
 <div dir="rtl">
 
-# تلقراميات
-
-نسخة تجريبية لشاشات Android TV و Google TV: ترتب فيديوهات وصوتيات قنواتك في تليقرام، وتشغلها على الشاشة.
-
-## رقم التحميل في Downloader
-
-# `8373335`
-
-## طريقة التحميل
-
-1. من متجر Google Play في الشاشة، نزّل تطبيق **[Downloader by AFTVnews](https://play.google.com/store/apps/details?id=com.esaba.downloader)**.
-2. افتحه، واكتب الرقم `8373335` في خانة الرابط، واضغط Go.
-3. لما يخلص التحميل، اضغط Install.
-4. إذا طلبت الشاشة إذن التثبيت، افتح الإعدادات اللي تظهر لك، واسمح لـ Downloader، وارجع واضغط Install.
-5. تلقى «تلقراميات» مع تطبيقات الشاشة.
-
-عندك التطبيق وتبغى توريه لغيرك؟ من شاشة الحسابات اضغط «نزّله على شاشة ثانية»، وتطلع الخطوات والرقم على شاشتك.
-
-أو حمّل [ملف التطبيق](https://github.com/jabaliov/talqramiyat/releases/latest/download/talqramiyat.apk) مباشرة. يحتاج Android 7 أو أحدث.
-
-## أول تشغيل
-
-1. اكتب اسم حسابك، واختر له رقم سري.
-2. امسح الرمز اللي على الشاشة بكاميرا جوالك. لازم يكون الجوال على نفس شبكة الشاشة.
-3. اكتب api_id و api_hash في الصفحة اللي تفتح. تلقاهم في [صفحة تليقرام للمطورين](https://my.telegram.org/apps). أول حساب بس يحتاجها.
-4. يطلع رمز ثاني. امسحه من تليقرام: الإعدادات، ثم الأجهزة، ثم ربط جهاز.
-5. ضيف قنواتك من «القنوات».
-
-## الجديد في قنواتك
-
-- كل ما تفتح قناة أو بوت، يشيّك التطبيق لحاله. وفوق الصفحة زر «حدّث القائمة».
-- إذا نزلت فيديوهات أو صوتيات أو بدأ بث، يطلع لك تنبيه والتطبيق مفتوح. وقت المشاهدة ينتظر لين تطلع من الفيديو.
-
-## أكثر من حساب
-
-- كل واحد يضيف حسابه بتليقرامه ورقمه السري، وله قنواته ومفضلته ومكان وقوفه.
-- «العام» يفتح بدون رقم، ويطلع فيه بس اللي شاركته الحسابات: مسلسل أو فيلم أو صوتيات.
-- أول ما يشارك حساب، يبقى دخوله محفوظ في الشاشة بدون ما يقفله الرقم، عشان يشتغل العام. إذا وقّف مشاركاته كلها يرجع مقفل.
-- الرقم السري ما نقدر نرجعه. لو نسيته، امسح الحساب من الشاشة وادخل من جديد.
-
-## التحديث
-
-من النسخة 1.2.3، تلقى زر «شيّك على التحديث» تحت الحسابات، ومعه رقم نسختك. إذا نزلت نسخة جديدة يصير «فيه تحديث». افتحه واضغط «حدّث الآن»، ووافق على التثبيت. دخولك وقنواتك تبقى مثل ما هي.
-
-- بعد نشر نسخة جديدة، ممكن تتأخر دقيقتين لين تظهر.
-- إذا طلع فحص Google، اضغط Scan app، وانتظر، ثم Install.
-
-- أول مرة تطلب الشاشة تسمح لتلقراميات بالتثبيت. اسمح له، وارجع واضغط «حدّث الآن» مرة ثانية.
-- إذا نسختك أقدم وما طلع لك زر التحديث، ثبّت الجديدة مرة وحدة بالرقم نفسه، بدون ما تحذف القديمة.
-- الفيديوهات الجديدة في قنواتك تطلع بدون تحديث.
-
-## خصوصيتك
-
-- تدخل بحسابك أنت، وتشوف القنوات اللي حسابك يقدر يفتحها فقط.
-- التطبيق يتصل بتليقرام مباشرة، والدخول محفوظ في شاشتك. ما عندنا خادم ولا نستقبل بياناتك.
-- الدخول يعطي التطبيق صلاحية حسابك كامل. تلغيه من تليقرام: الإعدادات، ثم الأجهزة.
-
-مشروع مستقل، وما له علاقة رسمية بتليقرام.
-
-برمجة: محمد جبلي، [github.com/jabaliov](https://github.com/jabaliov)
+| الميزة | وش تسوي لك |
+|---|---|
+| **الريموت يكفي** | تتنقل وتقدّم وترجّع بالأسهم، والكيبورد ما يطلع إلا إذا طلبته. |
+| **اكتب من جوالك** | امسح الرمز مرة وحدة، واكتب بعدها في أي صفحة. أو ابحث بصوتك. |
+| **نسخة بديلة** | إذا الحلقة منشورة أكثر من مرة وتعطلت وحدة، ينتقل للثانية. |
+| **الترجمة معها** | ملف الترجمة المنشور جنب الحلقة يركب لحاله. |
+| **القنوات والبوتات والبث** | كلها تنفتح من نفس المكان. |
+| **شارك مع أهل البيت** | قناة كاملة أو فيديو واحد، بضغطة تروح لـ«العام». |
 
 </div>
+
+<a name="install"></a>
+
+<img src="images/install.jpg" width="100%" alt="نزّله بثلاث خطوات: نزّل Downloader من Google Play في الشاشة، واكتب الرقم 8373335 واضغط Go، ثم اضغط Install">
+
+<p align="center" dir="rtl"><br><a href="https://play.google.com/store/apps/details?id=com.esaba.downloader">Downloader by AFTVnews في Google Play</a> &nbsp;&nbsp;&nbsp; <a href="https://github.com/jabaliov/talqramiyat/releases/latest/download/talqramiyat.apk">أو حمّل ملف التطبيق مباشرة</a><br><br></p>
+
+<div dir="rtl">
+
+<details><summary dir="rtl"><b>أول تشغيل: وش أسوي؟</b></summary>
+<div dir="rtl"><br>جهّز جوالك، وخله على نفس شبكة الشاشة.<ol dir="rtl">
+<li>اكتب اسمك، واختر لك رقم سري.</li>
+<li>امسح الرمز اللي على الشاشة بكاميرا الجوال.</li>
+<li>اكتب api_id و api_hash في الصفحة اللي تفتح. تاخذهم مجانًا من <a href="https://my.telegram.org/apps">صفحة تليقرام للمطورين</a>. هذي أطول خطوة، وتسويها مرة وحدة لأول حساب على الشاشة.</li>
+<li>يطلع رمز ثاني. امسحه من تليقرام: الإعدادات، ثم الأجهزة، ثم ربط جهاز.</li>
+<li>من «القنوات» الصق رابط قناتك، أو اخترها من قنواتك.</li>
+</ol><br><br></div></details>
+
+<details><summary dir="rtl"><b>الشاشة تقول التطبيق غير معروف</b></summary>
+<div dir="rtl"><br>لأنه ينزل من هنا، وما هو في متجر Google Play. إذا طلبت الشاشة إذن التثبيت، اسمح لـ Downloader وارجع واضغط Install. وإذا طلع فحص Google، اضغط Scan app وانتظر، ثم Install.<br><br></div></details>
+
+</div>
+
+<h2 align="center" dir="rtl">أسئلة قبل ما تنزّله</h2>
+
+<div dir="rtl">
+
+<details><summary dir="rtl"><b>مجاني فعلًا؟</b></summary>
+<div dir="rtl"><br>إيه. بدون اشتراك، وما نضيف أي إعلان.<br><br></div></details>
+
+<details><summary dir="rtl"><b>حسابي في أمان؟</b></summary>
+<div dir="rtl"><br><ul dir="rtl">
+<li>التطبيق يتصل بتليقرام مباشرة، ودخولك محفوظ في شاشتك. ما عندنا خادم، ولا يوصلنا شيء.</li>
+<li>الدخول يعطي التطبيق صلاحية حسابك كاملة، مثل أي جهاز تربطه. وتلغيه متى ما تبغى من تليقرام: الإعدادات، ثم الأجهزة.</li>
+<li>كود التطبيق ما هو منشور هنا. اللي في هذه الصفحة ملف التطبيق وشرحه، فالقرار لك.</li>
+<li>الرقم السري ما نقدر نرجعه. لو نسيته، امسح الحساب من الشاشة وادخل من جديد.</li>
+</ul><br><br></div></details>
+
+<details><summary dir="rtl"><b>إيش يشوف اللي يفتح «العام»؟</b></summary>
+<div dir="rtl"><br>بس اللي شاركته: قناة كاملة، أو مسلسل، أو فيلم، أو فيديو واحد، أو صوتيات. وعشان يشتغل بدون رقمك، يبقى دخول الحساب المشارك محفوظ في الشاشة بدون قفل. إذا وقّفت مشاركاتك كلها، يرجع مقفل.<br><br></div></details>
+
+<details><summary dir="rtl"><b>يشتغل على شاشتي؟</b></summary>
+<div dir="rtl"><br>على شاشات وأجهزة Android TV و Google TV، من Android 7 وفوق. ما يشتغل على Samsung و LG و Apple TV. وبعض صيغ الفيديو تعتمد على الشاشة نفسها، وإذا ما دعمتها يقول لك السبب.<br><br></div></details>
+
+<details><summary dir="rtl"><b>من وين المحتوى؟</b></summary>
+<div dir="rtl"><br>من القنوات اللي حسابك يقدر يفتحها فقط. التطبيق ما معه قنوات جاهزة، وما ينشر شيئًا. حقوق كل عمل لأصحابه.<br><br></div></details>
+
+<details><summary dir="rtl"><b>كيف يتحدث؟</b></summary>
+<div dir="rtl"><br>من زر «شيّك على التحديث» في الشاشة. إذا فيه نسخة جديدة، اضغط «حدّث الآن» ووافق على التثبيت، ودخولك وقنواتك تبقى مثل ما هي. الحلقات الجديدة في قنواتك ما تحتاج تحديث. ونسختك أقدم من 1.2.3؟ ثبّت الجديدة مرة وحدة بنفس الرقم، بدون ما تحذف القديمة.<br><br></div></details>
+
+</div>
+
+<h2 align="center" dir="rtl">تعرف أحد يتفرج من جواله وتلفزيونه قدامه؟</h2>
+
+<p align="center" dir="rtl">أرسل له الرقم، وخله يكبّر الصورة.<br><br>
+<b><a href="https://wa.me/?text=%D9%84%D9%82%D9%8A%D8%AA%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D9%8A%D8%B7%D9%84%D9%91%D8%B9%20%D9%82%D9%86%D9%88%D8%A7%D8%AA%20%D8%AA%D9%84%D9%8A%D9%82%D8%B1%D8%A7%D9%85%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86%D8%8C%20%D9%85%D8%B1%D8%AA%D8%A8%D8%A9%20%D9%85%D8%B3%D9%84%D8%B3%D9%84%D8%A7%D8%AA%20%D9%88%D8%A3%D9%81%D9%84%D8%A7%D9%85%20%D9%88%D8%B5%D9%88%D8%AA%D9%8A%D8%A7%D8%AA.%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%20%D9%84%D8%B4%D8%A7%D8%B4%D8%A7%D8%AA%20Android%20TV.%0A%D8%B1%D9%82%D9%85%D9%87%20%D9%81%D9%8A%20Downloader%3A%208373335%0Ahttps%3A//github.com/jabaliov/talqramiyat">واتساب</a></b> &nbsp;&nbsp;&nbsp; <b><a href="https://t.me/share/url?url=https%3A%2F%2Fgithub.com%2Fjabaliov%2Ftalqramiyat&text=%D9%84%D9%82%D9%8A%D8%AA%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D9%8A%D8%B7%D9%84%D9%91%D8%B9%20%D9%82%D9%86%D9%88%D8%A7%D8%AA%20%D8%AA%D9%84%D9%8A%D9%82%D8%B1%D8%A7%D9%85%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86%D8%8C%20%D9%85%D8%B1%D8%AA%D8%A8%D8%A9%20%D9%85%D8%B3%D9%84%D8%B3%D9%84%D8%A7%D8%AA%20%D9%88%D8%A3%D9%81%D9%84%D8%A7%D9%85%20%D9%88%D8%B5%D9%88%D8%AA%D9%8A%D8%A7%D8%AA.%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%20%D9%84%D8%B4%D8%A7%D8%B4%D8%A7%D8%AA%20Android%20TV.%0A%D8%B1%D9%82%D9%85%D9%87%20%D9%81%D9%8A%20Downloader%3A%208373335">تليقرام</a></b> &nbsp;&nbsp;&nbsp; <b><a href="https://twitter.com/intent/tweet?text=%D9%84%D9%82%D9%8A%D8%AA%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D9%8A%D8%B7%D9%84%D9%91%D8%B9%20%D9%82%D9%86%D9%88%D8%A7%D8%AA%20%D8%AA%D9%84%D9%8A%D9%82%D8%B1%D8%A7%D9%85%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D8%AA%D9%84%D9%81%D8%B2%D9%8A%D9%88%D9%86%D8%8C%20%D9%85%D8%B1%D8%AA%D8%A8%D8%A9%20%D9%85%D8%B3%D9%84%D8%B3%D9%84%D8%A7%D8%AA%20%D9%88%D8%A3%D9%81%D9%84%D8%A7%D9%85%20%D9%88%D8%B5%D9%88%D8%AA%D9%8A%D8%A7%D8%AA.%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A%20%D9%84%D8%B4%D8%A7%D8%B4%D8%A7%D8%AA%20Android%20TV.%0A%D8%B1%D9%82%D9%85%D9%87%20%D9%81%D9%8A%20Downloader%3A%208373335%0A&url=https%3A%2F%2Fgithub.com%2Fjabaliov%2Ftalqramiyat">إكس</a></b><br><br>
+<a href="images/share.jpg"><img src="images/share.jpg" width="360" alt="صورة للمشاركة: قنواتك في تليقرام على شاشة بيتك، والرقم 8373335 ورمز الصفحة"></a><br>
+احفظ الصورة وأرسلها، وفيها الرقم والرمز.<br><br>
+أحد زارك وسألك عنه؟ من شاشة الحسابات اضغط «نزّله على شاشة ثانية»، وتطلع له الخطوات.<br><br></p>
+
+<p align="center" dir="rtl">عجبك؟ اضغط ⭐ فوق، عشان يوصل لغيرك.<br>واجهك شيء، أو عندك فكرة؟ <a href="https://github.com/jabaliov/talqramiyat/issues/new">اكتبها لنا</a>.<br><br></p>
+
+<p align="center" dir="rtl">من نفس العائلة: <b><a href="https://github.com/jabaliov/fonoon">فنون كرتون</a></b> و<b><a href="https://github.com/jabaliov/fonoon-masrah">فنون مسرح</a></b> و<b><a href="https://github.com/jabaliov/fonoon-tv">فنون التلفزيون</a></b><br><br></p>
+
+<details><summary><b>English</b></summary>
+<br>Talqramiyat puts the Telegram channels you already follow on your TV. It sorts episodes into shows, keeps films, clips and audio apart, remembers where you stopped, and tells you when something new arrives. Several people can share one screen, each with their own Telegram account and PIN.<br><br>
+<b>Install:</b> open Downloader on an Android TV or Google TV device (Android 7 or later), enter <b>8373335</b>, then press Install. The first account also needs a free api_id and api_hash from <a href="https://my.telegram.org/apps">my.telegram.org</a>. The interface is in Arabic.<br><br>
+Free, no ads added by us, and no server of ours: the app talks to Telegram directly. The source code is not published. Not affiliated with Telegram.
+</details>
+
+<p align="center" dir="rtl"><br><sub>لقطات الشاشة من التطبيق نفسه، والأعمال اللي فيها أسماء ورسوم من تصميمنا للعرض فقط.<br>مشروع مستقل، وما له علاقة رسمية بتليقرام.</sub><br><br>برمجة: محمد جبلي، <a href="https://github.com/jabaliov">github.com/jabaliov</a></p>
