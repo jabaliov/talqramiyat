@@ -20,8 +20,9 @@
 
 | الميزة | وش تسوي لك |
 |---|---|
-| **الريموت يكفي** | تتنقل وتقدّم وترجّع بالأسهم، والكيبورد ما يطلع إلا إذا طلبته. |
+| **الريموت يكفي** | اضغط السهم مطوّل، وينزل ويطلع بسلاسة. والكيبورد ما يطلع إلا إذا طلبته. |
 | **اكتب من جوالك** | امسح الرمز مرة وحدة، واكتب بعدها في أي صفحة. أو ابحث بصوتك. |
+| **رقمك السري ما يبان** | اكتبه من جوالك، والشاشة ما تطلّع إلا نقاط. ينرسل مشفرًا. |
 | **نسخة بديلة** | إذا الحلقة منشورة أكثر من مرة وتعطلت وحدة، ينتقل للثانية. |
 | **الترجمة معها** | ملف الترجمة المنشور جنب الحلقة يركب لحاله. |
 | **رتّبها على كيفك** | غيّر الأسماء، وادمج مسلسلين طلعوا منفصلين، وانقل حلقة لمكانها، وأخفِ اللي ما تبغاه. |
@@ -93,7 +94,22 @@
 
 <p align="center" dir="rtl">عجبك؟ اضغط ⭐ فوق، عشان يوصل لغيرك.<br>واجهك شيء، أو عندك فكرة؟ <a href="https://github.com/jabaliov/talqramiyat/issues/new">اكتبها لنا</a>.<br><br></p>
 
-<p align="center" dir="rtl">من نفس العائلة: <b><a href="https://github.com/jabaliov/fonoon">فنون كرتون</a></b> و<b><a href="https://github.com/jabaliov/fonoon-masrah">فنون مسرح</a></b> و<b><a href="https://github.com/jabaliov/fonoon-tv">فنون التلفزيون</a></b><br><br></p>
+<h2 align="center" dir="rtl">ثبّت واحد، والباقي من داخله</h2>
+
+<p align="center" dir="rtl">كل تطبيق فيه صفحة «تطبيقات فنون»: تثبّت منها أي واحد من العائلة وتحدّثه بضغطة، وما ترجع لـ Downloader. الشاشة تسألك توافق، وبس.</p>
+
+<div dir="rtl" align="center">
+
+| | التطبيق | وش فيه | رقمه في Downloader |
+|---|---|---|---|
+| <img src="https://jabaliov.github.io/fonoon/family/cartoon.png" width="44" alt=""> | **[فنون كرتون](https://github.com/jabaliov/fonoon)** | كرتون زمان بحلقاته وشاراته | `7836170` |
+| <img src="https://jabaliov.github.io/fonoon/family/masrah.png" width="44" alt=""> | **[فنون مسرح](https://github.com/jabaliov/fonoon-masrah)** | المسرحيات العربية كاملة | `4068874` |
+| <img src="https://jabaliov.github.io/fonoon/family/cinema.png" width="44" alt=""> | **[فنون السينما](https://github.com/jabaliov/fonoon-cinema)** | الأفلام العربية، الطويلة والقصيرة | `9110759` |
+| <img src="https://jabaliov.github.io/fonoon/family/tv.png" width="44" alt=""> | **[فنون التلفزيون](https://github.com/jabaliov/fonoon-tv)** | المسلسلات العربية بمواسمها | `3941400` |
+| <img src="https://jabaliov.github.io/fonoon/family/contests.png" width="44" alt=""> | **[فنون المسابقات](https://github.com/jabaliov/fonoon-contests)** | من سيربح المليون وإخوانه | `6282712` |
+| <img src="https://jabaliov.github.io/fonoon/family/tarab.png" width="44" alt=""> | **[فنون الطرب](https://github.com/jabaliov/fonoon-tarab)** | الأغنية العربية بكل نسخها وحفلاتها | `8857707` |
+
+</div>
 
 <details><summary><b>English</b></summary>
 <br>Talqramiyat puts the Telegram channels you already follow on your TV. It sorts episodes into shows, keeps films, clips and audio apart, remembers where you stopped, and tells you when something new arrives. Several people can share one screen, each with their own Telegram account and PIN.<br><br>
